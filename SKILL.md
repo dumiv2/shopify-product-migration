@@ -51,7 +51,7 @@ description: Quy trình chuẩn end-to-end để migrate một sản phẩm drop
       - **Khối 1 — `Watch It In Action` (`.gn-vid-grid`)**: Lưới 4 cột `9/16` chứa 4 thẻ `<video>` `.mp4` (từ Shopify Files), `autoplay muted loop playsinline`.
       - **Khối 2 — Text & Image xen kẽ (`.gn-twi-row` và `.gn-twi-row is-rev`)**: **Đúng 3 hàng** xen kẽ trái/phải (1 bên ảnh lớn bo góc sạch, 1 bên `<h3>` + 2 đoạn `<p>` giải thích lợi ích/công năng). Không nhồi thêm hàng thứ 4, không dùng lưới 4 card nhỏ hay bảng size thô.
    3. **`custom_liquid` (Photo Reviews Grid — chuẩn `.gn-rev-wrap` / `.gn-rev-grid`)**:
-      - Lưới 3 cột hiển thị 6–9 thẻ `.gn-rev-card` có ảnh thực tế vuông (`aspect-ratio: 1/1`), 5 sao, tiêu đề, nội dung review và badge `Verified Buyer`.
+      - Lưới 3 cột hiển thị 6–9 thẻ `.gn-rev-card` có ảnh **review thực tế của khách hàng** (lấy từ Amazon / AliExpress / CJ hoặc trích frame sạch không chữ từ video review thật của khách), tuyệt đối **không** dùng lại ảnh studio/AI của sản phẩm. Kèm 5 sao, tiêu đề, nội dung review và badge `Verified Buyer`.
    4. **`judgeme_apps_reviews`**: Widget Judge.me Reviews.
    5. **`collapsible_content` (FAQ)**: 4–6 câu hỏi thường gặp viết riêng cho đúng sản phẩm đó. Tuyệt đối không để sót chữ mẫu của sản phẩm khác.
 3. **Đẩy template & gán cho sản phẩm:**
