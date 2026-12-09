@@ -76,4 +76,4 @@ description: Quy trình chuẩn end-to-end để migrate một sản phẩm drop
 - [ ] **QA Ảnh & Nội dung:** Ảnh sạch 100% (không logo cũ, không badge `BIG SALE`, không chữ TQ); bullet trong `main`, các hàng `.gn-twi-row` xen kẽ ảnh-chữ và FAQ khớp đúng sản phẩm.
 - [ ] **QA Giá & Kho:** Giá đúng công thức >63% profit; đã nối SKU CJ; `Sell when out of stock` **chưa bật**.
 - [ ] **QA Short Video & Reviews:** Khối `.gn-vid-grid` chạy `<video>` `.mp4` thật (không phải YouTube `<iframe>` hay placeholder); có khối Photo Reviews `.gn-rev-grid` + Judge.me reviews **Published**.
-- [ ] **QA Live Storefront:** Mở trực tiếp `https://shopgoodnook.com/products/<handle>` trên trình duyệt để kiểm tra bố cục thực tế giống `dinosaur-talking-flash-cards-learning-set` và kiểm tra `products/<handle>.json`.
+- [ ] **QA Live Storefront & `visual-qa-critic`:** Mở trực tiếp `https://shopgoodnook.com/products/<handle>` trên trình duyệt, chạy đủ 5 cổng của skill **`visual-qa-critic`** (Price-to-Visual Trust, CJ SKU Fidelity, Gallery Diversity, Video Authenticity, Real Buyer Reviews — tất cả >= 8/10) và kiểm tra `products/<handle>.json`.
