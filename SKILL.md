@@ -36,6 +36,7 @@ description: Quy trình chuẩn end-to-end để migrate một sản phẩm drop
    - `Phí ship = $4.99` | `Doanh thu = Giá bán + 4.99` | `Fee cổng = 4.4% × Doanh thu`
    - `Profit = Doanh thu × 0.956 - (Cost hàng + Ship CJ)`
    - Đảm bảo `% Profit = Profit / Doanh thu > 63%` (và cân đối không chênh quá 30% so với domain cũ trừ khi user chốt mức giá riêng).
+   - **`Compare-at price` (BẮT BUỘC — Save 50%):** Luôn đặt `Compare-at price = ~2x Giá bán` (đuôi `.99`, ví dụ bán `$89.99` → compare-at `$179.99`, bán `$29.99` → compare-at `$59.99`) để hiển thị gạch giá giảm 50% đồng bộ với các sản phẩm khác trên store.
 
 ---
 
