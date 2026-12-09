@@ -11,10 +11,9 @@ description: Quy trình chuẩn end-to-end để migrate một sản phẩm drop
 ---
 
 ## Bước 1: Thu Thập Ảnh Sạch & Short Video `.mp4`
-1. **Ảnh sản phẩm sạch (BẮT BUỘC):**
-   - Lấy bộ ảnh sản phẩm + ảnh chi tiết từ domain cũ, hoặc từ **CJdropshipping** / **AliExpress** nếu domain cũ ít ảnh.
+1. **Ảnh sản phẩm sạch & sắc nét (BẮT BUỘC — CẤM DÙNG ẢNH MỜ/VỠ `w400`/`w500`):**
+   - **Ưu tiên lấy ảnh gốc độ phân giải cao từ CJdropshipping** (bỏ query resize `?x-oss-process=...` để lấy ảnh full-res) hoặc AliExpress; nếu ảnh gốc có chữ TQ/badge xấu hoặc chưa đẹp, dùng **`image-generator`** để tạo/chỉnh sửa lại ảnh lifestyle sắc nét đúng theo sản phẩm.
    - **TUYỆT ĐỐI LOẠI BỎ** mọi ảnh có chữ/logo/watermark của domain cũ (Sakerplus, Housewor...), badge giả (`BIG SALE 50%`), hoặc chữ Trung Quốc.
-   - Nếu `cdn.myshopage.com` chặn tải trực tiếp (`403 Forbidden`), mở trang nguồn trên Brave (`chrome-devtools`), dùng `fetch()` trong DOM chuyển sang base64 rồi lưu ra file local.
 2. **Short Video `.mp4` thật (3–4 video ngắn ĐÚNG SẢN PHẨM & ĐA DẠNG GÓC ĐỘ — CẤM NHÚNG YOUTUBE `<iframe>`, CẤM CẮT 1 VIDEO RA NHIỀU ĐOẠN, CẤM LẤY VIDEO SAI MẪU):**
    - **Bắt buộc đúng mẫu sản phẩm (kiểm tra trực quan):** Mở video đối chiếu từng chi tiết (kiểu dáng, mái, cửa sổ, khung chân, chất liệu) phải khớp với ảnh sản phẩm chính. Tuyệt đối không lấy video sản phẩm khác loại.
    - **Bắt buộc đa dạng nội dung (không trùng 3 video cùng 1 kiểu lắp ráp):** Các ô video phải chia rõ mục đích chuyển đổi:
