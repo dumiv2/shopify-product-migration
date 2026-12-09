@@ -40,7 +40,9 @@ description: Quy trình chuẩn end-to-end để migrate một sản phẩm drop
 
 ## Bước 3: Dựng Sản Phẩm & Cấu Trúc Landing Template Chuẩn (`dino-flashcards-landing`)
 1. **Trong Shopify Admin (`16pspb-nk`):**
-   - Status: **`Active`** | **Media:** Upload đủ bộ ảnh sạch (dùng `browser` subagent `setInputFiles` qua `browser_sandbox/uploads/`).
+   - Status: **`Active`** | **Media (Gallery chính):**
+     - **Xóa sạch toàn bộ ảnh cũ/xấu/mờ/badge giả (`BIG SALE`, `VS` thô)** khỏi Media; đưa ảnh lifestyle/studio sắc nét nhất lên **vị trí #1 (Hero)**.
+     - **Thêm cả các short video `.mp4` vào Product Media gallery** (upload cùng bộ ảnh sạch bằng `browser` subagent `setInputFiles` qua `browser_sandbox/uploads/`) để khách xem video ngay tại slider ảnh chính.
    - **Product Description:** Điền mô tả chuẩn, sạch tên brand cũ.
    - **Inventory:** **KHÔNG bật** `Sell when out of stock` (luôn để unchecked).
 2. **Cấu trúc Landing Template (`templates/product.<handle>-landing.json`) — BẮT BUỘC GIỐNG `product.dino-flashcards-landing.json`:**
