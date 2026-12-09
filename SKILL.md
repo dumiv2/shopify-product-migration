@@ -15,7 +15,8 @@ description: Quy trình chuẩn end-to-end để migrate một sản phẩm drop
    - Lấy bộ ảnh sản phẩm + ảnh chi tiết từ domain cũ, hoặc từ **CJdropshipping** / **AliExpress** nếu domain cũ ít ảnh.
    - **TUYỆT ĐỐI LOẠI BỎ** mọi ảnh có chữ/logo/watermark của domain cũ (Sakerplus, Housewor...), badge giả (`BIG SALE 50%`), hoặc chữ Trung Quốc.
    - Nếu `cdn.myshopage.com` chặn tải trực tiếp (`403 Forbidden`), mở trang nguồn trên Brave (`chrome-devtools`), dùng `fetch()` trong DOM chuyển sang base64 rồi lưu ra file local.
-2. **Short Video `.mp4` thật (3–4 video ngắn / sản phẩm — CẤM NHÚNG YOUTUBE `<iframe>` HAY ĐỂ TEXT PLACEHOLDER):**
+2. **Short Video `.mp4` thật (3–4 video ngắn ĐÚNG SẢN PHẨM — CẤM NHÚNG YOUTUBE `<iframe>`, CẤM CẮT 1 VIDEO RA NHIỀU ĐOẠN, CẤM LẤY VIDEO SAI MẪU):**
+   - **Bắt buộc đúng mẫu sản phẩm:** Video phải quay đúng sản phẩm đang bán (cùng kiểu dáng, chất liệu, màu sắc). Tuyệt đối không lấy video sản phẩm khác loại (ví dụ bán nhà vải Oxford gấp gọn thì không lấy video nhà nhựa cứng 2 tầng) và không cắt 1 video ra dùng lặp lại cho nhiều ô.
    - **Nguồn kiếm video:**
      1. Video `<video>` / `.mp4` trực tiếp từ domain cũ (nếu có).
      2. Video sản phẩm trên **CJdropshipping** hoặc **AliExpress**.
