@@ -15,8 +15,13 @@ description: Quy trình chuẩn end-to-end để migrate một sản phẩm drop
    - Lấy bộ ảnh sản phẩm + ảnh chi tiết từ domain cũ, hoặc từ **CJdropshipping** / **AliExpress** nếu domain cũ ít ảnh.
    - **TUYỆT ĐỐI LOẠI BỎ** mọi ảnh có chữ/logo/watermark của domain cũ (Sakerplus, Housewor...), badge giả (`BIG SALE 50%`), hoặc chữ Trung Quốc.
    - Nếu `cdn.myshopage.com` chặn tải trực tiếp (`403 Forbidden`), mở trang nguồn trên Brave (`chrome-devtools`), dùng `fetch()` trong DOM chuyển sang base64 rồi lưu ra file local.
-2. **Short Video `.mp4` thật (3–4 video ngắn ĐÚNG SẢN PHẨM — CẤM NHÚNG YOUTUBE `<iframe>`, CẤM CẮT 1 VIDEO RA NHIỀU ĐOẠN, CẤM LẤY VIDEO SAI MẪU):**
-   - **Bắt buộc đúng mẫu sản phẩm:** Video phải quay đúng sản phẩm đang bán (cùng kiểu dáng, chất liệu, màu sắc). Tuyệt đối không lấy video sản phẩm khác loại (ví dụ bán nhà vải Oxford gấp gọn thì không lấy video nhà nhựa cứng 2 tầng) và không cắt 1 video ra dùng lặp lại cho nhiều ô.
+2. **Short Video `.mp4` thật (3–4 video ngắn ĐÚNG SẢN PHẨM & ĐA DẠNG GÓC ĐỘ — CẤM NHÚNG YOUTUBE `<iframe>`, CẤM CẮT 1 VIDEO RA NHIỀU ĐOẠN, CẤM LẤY VIDEO SAI MẪU):**
+   - **Bắt buộc đúng mẫu sản phẩm (kiểm tra trực quan):** Mở video đối chiếu từng chi tiết (kiểu dáng, mái, cửa sổ, khung chân, chất liệu) phải khớp với ảnh sản phẩm chính. Tuyệt đối không lấy video sản phẩm khác loại.
+   - **Bắt buộc đa dạng nội dung (không trùng 3 video cùng 1 kiểu lắp ráp):** Các ô video phải chia rõ mục đích chuyển đổi:
+     - *Video 1:* Trải nghiệm thực tế (thú cưng / người dùng sử dụng thực tế ngoài trời/trong nhà).
+     - *Video 2:* Test tính năng nổi bật (tưới nước test chống thấm, test độ bền, giữ nhiệt...).
+     - *Video 3:* Mở hộp / lắp ráp nhanh gọn (tối đa **1** video lắp ráp).
+   - **Nguồn kiếm video chuẩn:** Tìm trên **TikTok**, **Meta Ad Library** (search tên sản phẩm để lấy video ads thật của đúng mẫu), hoặc video từ CJ / AliExpress.
    - **Nguồn kiếm video:**
      1. Video `<video>` / `.mp4` trực tiếp từ domain cũ (nếu có).
      2. Video sản phẩm trên **CJdropshipping** hoặc **AliExpress**.
