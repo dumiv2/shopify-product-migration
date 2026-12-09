@@ -15,7 +15,8 @@ description: Quy trình chuẩn end-to-end để migrate một sản phẩm drop
    - **Ưu tiên lấy ảnh gốc độ phân giải cao từ CJdropshipping** (bỏ query resize `?x-oss-process=...` để lấy ảnh full-res) hoặc AliExpress; nếu ảnh gốc có chữ TQ/badge xấu hoặc chưa đẹp, dùng **`image-generator`** để tạo/chỉnh sửa lại ảnh lifestyle sắc nét đúng theo sản phẩm.
    - **TUYỆT ĐỐI LOẠI BỎ** mọi ảnh có chữ/logo/watermark của domain cũ (Sakerplus, Housewor...), badge giả (`BIG SALE 50%`), hoặc chữ Trung Quốc.
 2. **Short Video `.mp4` thật (3–4 video ngắn ĐÚNG SẢN PHẨM & ĐA DẠNG GÓC ĐỘ — CẤM NHÚNG YOUTUBE `<iframe>`, CẤM CẮT 1 VIDEO RA NHIỀU ĐOẠN, CẤM LẤY VIDEO SAI MẪU):**
-   - **Bắt buộc đúng mẫu sản phẩm (kiểm tra trực quan):** Mở video đối chiếu từng chi tiết (kiểu dáng, mái, cửa sổ, khung chân, chất liệu) phải khớp với ảnh sản phẩm chính. Tuyệt đối không lấy video sản phẩm khác loại.
+   - **Bắt buộc kiểm tra frame video trước khi upload (Video Frame Audit Gate):** Trước khi upload bất kỳ file `.mp4` nào lên Shopify, **bắt buộc** dùng `ffmpeg` trích xuất ít nhất 2 frame (`-ss 00:00:02` và `-ss 00:00:06`, `-vframes 1`) và mở xem bằng `read_file` để xác nhận đúng mẫu sản phẩm 100%, không dính watermark shop khác và các clip khác nhau.
+   - **Bắt buộc dùng ảnh review THỰC TẾ của khách hàng (Real Buyer Review Photo Gate):** Ảnh trong `.gn-rev-card` và Judge.me **bắt buộc** là ảnh thật do người mua tự chụp lấy từ **AliExpress / Amazon / CJdropshipping** (đã kiểm tra trực quan qua `read_file`). **TUYỆT ĐỐI CẤM** dùng lại ảnh marketing infographic, banner có chữ quảng cáo, hoặc ảnh studio/AI của sản phẩm vào mục Customer Reviews.
    - **Bắt buộc đa dạng nội dung (không trùng 3 video cùng 1 kiểu lắp ráp):** Các ô video phải chia rõ mục đích chuyển đổi:
      - *Video 1:* Trải nghiệm thực tế (thú cưng / người dùng sử dụng thực tế ngoài trời/trong nhà).
      - *Video 2:* Test tính năng nổi bật (tưới nước test chống thấm, test độ bền, giữ nhiệt...).
